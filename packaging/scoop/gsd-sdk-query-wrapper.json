@@ -1,0 +1,23 @@
+{
+  "version": "__VERSION__",
+  "description": "Compatibility wrapper for gsd-sdk query commands.",
+  "homepage": "https://github.com/phoenix-lib/gsd-sdk-query-wrapper",
+  "license": "MIT",
+  "depends": "nodejs",
+  "url": "https://registry.npmjs.org/@phoenix-lib/gsd-sdk-query-wrapper/-/gsd-sdk-query-wrapper-__VERSION__.tgz",
+  "hash": "__SHA256__",
+  "extract_dir": "package",
+  "bin": [
+    [
+      "bin\\gsd-sdk.mjs",
+      "gsd-sdk"
+    ]
+  ],
+  "checkver": {
+    "url": "https://registry.npmjs.org/@phoenix-lib/gsd-sdk-query-wrapper/latest",
+    "jsonpath": "$.version"
+  },
+  "autoupdate": {
+    "url": "https://registry.npmjs.org/@phoenix-lib/gsd-sdk-query-wrapper/-/gsd-sdk-query-wrapper-$version.tgz"
+  }
+}

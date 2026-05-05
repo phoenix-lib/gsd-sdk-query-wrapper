@@ -1,0 +1,53 @@
+{
+  "name": "@phoenix-lib/gsd-sdk-query-wrapper",
+  "version": "0.1.0",
+  "description": "Compatibility wrapper for gsd-sdk query commands backed by gsd-tools.",
+  "type": "module",
+  "bin": {
+    "gsd-sdk": "bin/gsd-sdk.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test/query.test.mjs",
+    "prepack": "npm test"
+  },
+  "keywords": [
+    "gsd",
+    "gsd-sdk",
+    "cli",
+    "wrapper"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/phoenix-lib/gsd-sdk-query-wrapper.git"
+  },
+  "homepage": "https://github.com/phoenix-lib/gsd-sdk-query-wrapper#readme",
+  "bugs": {
+    "url": "https://github.com/phoenix-lib/gsd-sdk-query-wrapper/issues"
+  },
+  "license": "MIT",
+  "os": [
+    "darwin",
+    "linux",
+    "win32"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "@gsd-build/sdk": "*"
+  },
+  "peerDependenciesMeta": {
+    "@gsd-build/sdk": {
+      "optional": true
+    }
+  }
+}
